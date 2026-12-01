@@ -1,3 +1,5 @@
+> **Moved:** this history continues, merged with its regulations, session-laws and constitution companions, at [lexifina/united-states-delaware-law](https://github.com/lexifina/united-states-delaware-law). This copy is archived and kept for existing forks.
+
 # United States (Delaware): law history in git
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of Delaware, United States, which global-law reads at `united-states/delaware/acts/`.
